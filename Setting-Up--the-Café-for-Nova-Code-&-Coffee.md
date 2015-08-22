@@ -8,10 +8,10 @@
 * Print out the [direction signs] (https://github.com/NoVACodeCoffee/meetup_signage/blob/master/Nova_Code_n_Coffee_BW_Signs.pdf). Each one is unique. One goes on the wooden gate outside the cafe, the second goes on the elevator door in the lobby, and the third goes on the glass front door.
 
 ## During
-* Have everyone up and go through a standup at 9:15
-* Announcements: We have coffee mugs, coffee, and snacks you have use. Sodas and candy are around the corner.
+* Lead the attendants a standup at 9:15. Offer the opportunity for folks to announce anything they like, talk about what they're working on, their name, etc.
+* Make general announcement: We have coffee mugs, coffee, and snacks you have use. Sodas and candy are around the corner.
 * Ask folks to help pick up
 
 ## After
-* Email Allison to let her know we're done
+* Email Allison to let her know we're done. Make sure the glass cafe door is closed.
 
