@@ -5,7 +5,7 @@
 * Place all the sauce and seasoning caddies under the mail cart.
 * layout extension cords however you see fit so all the tables have access
 * layout coffee mugs
-* Print out the maps 
+* Print out the [direction signs] (https://github.com/NoVACodeCoffee/meetup_signage/blob/master/Nova_Code_n_Coffee_BW_Signs.pdf) 
 
 ## During
 * Have everyone up and go through a standup at 9:15
