@@ -13,5 +13,6 @@
 * Ask folks to help pick up
 
 ## After
-* Email Allison to let her know we're done. Make sure the glass cafe door is closed.
-
+* clean up and put everything back as it was found from the setup steps.
+* Make sure Patio Door is locked. if not locked by 12:30, work with Alison to get it locked.
+* Email Alison (amitchell-at-customink-dot-com) to let her know we’re done and door is locked.
