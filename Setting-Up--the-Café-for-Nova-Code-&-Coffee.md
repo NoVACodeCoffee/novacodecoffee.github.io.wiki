@@ -1,4 +1,5 @@
 ## Before
+* Call Datawatch to get the doors unlocked. See Nathan or Kalimar.
 * Use the mailroom cart to pickup the extension cords and mugs in Nate's office
 * Print out a [sign-in sheet](https://github.com/NoVACodeCoffee/meetup_signage/blob/master/Nova_Code_n_Coffee_signin_sheet.pdf) and ask attendees to sign-in.
 * Suggested Table layout
